@@ -1,0 +1,5 @@
+{
+  "name": "Tempocloud",
+  "description": "Tactile liquid-glass music player with live-composed tracks, local audio import, a 5-band EQ, and PIN-locked playlists.",
+  "requestFramePermissions": []
+}
